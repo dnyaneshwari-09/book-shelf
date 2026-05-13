@@ -1,23 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
-
+import logo from "./logo.svg";
+import "./App.css";
+import "bootstrap/dist/css/bootstrap.min.css";
+import NavBar from "./components/NavBar";
+import Footer from "./components/Footer";
+import FetchBooks from "./components/FetchBooks";
+import { useEffect, useState } from "react";
 function App() {
+  const [searchTerm, setSearchTerm] = useState("javascript");
+
+  // Add search handler function
+  const handleSearch = (term) => {
+    setSearchTerm(term);
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <NavBar onSearch={handleSearch} />
+
+      <h3>Hello Book Shelf</h3>
+      <FetchBooks searchTerm={searchTerm} />
+      <Footer />
     </div>
   );
 }
