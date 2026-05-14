@@ -1,10 +1,10 @@
-import logo from "./logo.svg";
+// import logo from "./logo.svg";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 import FetchBooks from "./components/FetchBooks";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 function App() {
   const [searchTerm, setSearchTerm] = useState("javascript");
 

@@ -5,9 +5,7 @@ function NavBar({ onSearch }) {
     <>
       <nav class="navbar bg-body-tertiary fixed-top ">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">
-            Book Shelf
-          </a>
+          <a href="/">Home</a>
 
           <SearchBar onSearch={onSearch} />
           {/* <form class="d-flex mt-3" role="search">
